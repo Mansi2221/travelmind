@@ -5,7 +5,7 @@ import { TRAVELMIND_SYSTEM_PROMPT } from "./prompts";
 
 function getModel() {
   return new ChatOpenAI({
-    modelName: "meta-llama/llama-4-scout-17b-16e-instruct",
+    modelName: "openai/gpt-oss-120b",
     openAIApiKey: process.env.GROQ_API_KEY,
     temperature: 0,
     streaming: true,
